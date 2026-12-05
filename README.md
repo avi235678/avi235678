@@ -139,12 +139,9 @@ To become a successful Data Scientist by continuously learning, building innovat
 GitHub: "avi235678" (https://github.com/avi235678)
 
 ---
----
 ## 🔥 GitHub Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=avi235678&theme=tokyonight&hide_border=true" />
-</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=avi235678&v=2)
 
 ⭐ Thank you for visiting my GitHub Profile!
 
