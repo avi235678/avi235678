@@ -1,0 +1,119 @@
+Hi, I'm Shubhangi! 👋
+
+Aspiring Data Scientist | Python Developer | Machine Learning & Deep Learning Enthusiast
+
+Welcome to my GitHub Profile! 🚀
+
+I have a strong interest in Data Science, Artificial Intelligence and Machine Learning.
+
+I enjoy exploring data, building predictive models and developing real-world projects using Python.
+
+I believe in continuous learning, problem-solving and transforming data into meaningful insights.
+
+---
+
+🚀 Technical Skills
+
+Programming Languages
+
+- Python
+- SQL
+
+Data Analysis & Visualization
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+Machine Learning
+
+- Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- Ridge Regression
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+Deep Learning
+
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+
+Tools & Technologies
+
+- Jupyter Notebook
+- PyCharm
+- Git & GitHub
+- Streamlit
+
+---
+
+💻 My Projects
+
+Machine Learning Projects
+
+- Student Performance Prediction
+- Customer Churn Prediction
+- Linear Regression
+- Multiple Linear Regression
+- Ridge Regression
+
+Deep Learning Projects
+
+- Wine Quality Prediction using ANN
+- Iris Classification using Neural Network
+- NEU Surface Defect Detection using CNN & ResNet50
+
+AI & Prediction Projects
+
+- TCS Stock Price Prediction using RNN
+
+---
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=avi235678&show_icons=true&theme=tokyonight&hide_border=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=avi235678&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+🌱 Currently Learning
+
+- Advanced Machine Learning
+- Deep Learning
+- Artificial Intelligence
+- Model Optimization
+- Real-World Data Science Projects
+
+---
+
+🎯 My Goal
+
+To become a successful Data Scientist by continuously learning, building innovative projects and solving real-world problems.
+
+---
+
+💡 My Interests
+
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Predictive Analytics
+- Data Visualization
+
+---
+
+🤝 Connect With Me
+
+GitHub: "avi235678" (https://github.com/avi235678)
+
+---
+
+⭐ Thank you for visiting my GitHub Profile!
+
+Keep Learning | Keep Building | Keep Growing 🚀
