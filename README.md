@@ -1,6 +1,6 @@
 Hi, I'm Shubhangi! 👋
 <p align="center">
-  <img src="./github.png" width="100%" />
+  <img src="./professionalbanner.png" width="100%" />
 </p>
 
 Aspiring Data Scientist | Python Developer | Machine Learning & Deep Learning Enthusiast
