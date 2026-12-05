@@ -10,6 +10,10 @@ I enjoy exploring data, building predictive models and developing real-world pro
 
 I believe in continuous learning, problem-solving and transforming data into meaningful insights.
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=avi235678&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
+
 ---
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Deep+Learning+Explorer;Python+Developer" />
